@@ -1,0 +1,42 @@
+{
+  "id": 368,
+  "year": 2016,
+  "question_id_specific": 121,
+  "full_question": "Encontrándose de guardia médica en el Servicio de Urgencias de su hospital, tiene que atender a un paciente de 64 años de edad con insuficiencia respiratoria aguda. Su estado clínico es crítico, con baja saturación de oxígeno e inestabilidad hemodinámica. Se realiza Rx urgente de tórax que muestra atelectasia de 2/3 del pulmón derecho. Se procede a intubación orotraqueal y ventilación en modo asistido, con Fi02 de 1,0. En una gasometría arterial practicada posterior­ mente obtenemos estos valores: pH 7,23; Pa02 60 mmHg y PaC02 30 mmHg. ¿Cuál es la causa de la hipoxemia?:",
+  "full_answer": "Cortocircuito",
+  "type": "",
+  "options": {
+    "1": "Cortocircuito",
+    "2": "Hipoventilación",
+    "3": "Baja presión de 02 inspirado",
+    "4": "Enfermedad neuromuscular",
+    "5": null
+  },
+  "correct_option": 1,
+  "explanations": {
+    "1": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "La FiO2 de 1 y la hiperventilación con la ventilación mecánica, demostrada por la baja PCO2, no consiguen remontar suficientemente la PO2, debido a un trastorno en la V/Q, con shunt probable en la zona de la atelectasia pulmonar, probablemente aguda, dado que el pulmón no ha podido crear mecanismos compensatorios de limitar la perfusión en las zonas mal ventiladas."
+    },
+    "2": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

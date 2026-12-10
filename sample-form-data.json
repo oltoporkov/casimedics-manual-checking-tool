@@ -1,0 +1,47 @@
+[
+  {
+    "text": "Nos consulta una mujer de 84 años, por insomnio de conciliación. Tras fracasar a medidas de higiene del sueño, se decide iniciar tratamiento farmacológico. ¿Cuál de los siguientes fármacos seleccionaría para la paciente?",
+    "options": ["Diacepam", "Lormetacepam", "Fenobarbital", "Clordiacepóxido", "Cloracepato"],
+    "correctIndex": 1
+  },
+  {
+    "text": "Acude a la consulta un hombre de 67 años, ex-fumador, diagnosticado hace 1 año de EPOC moderada-grave (FEV1 45%). Refiere disnea de moderados esfuerzos. Durante el último año ha tenido 2 episodios de exacerbación aguda tratados de forma ambulatoria con prednisona y antibiótico. Actualmente está siendo tratado con tiotropio y budesonida/formoterol. ¿Cuál de las siguientes estrategias terapéuticas NO sería recomendable para este paciente?",
+    "options": ["Ajuste del tratamiento inhalado con broncodilatadores", "Iniciar pauta de glucocorticoides orales", "Comprobar técnica inhalatoria", "Iniciar oxigenoterapia crónica domiciliaria"],
+    "correctIndex": 1
+  },
+  {
+    "text": "Juan tiene 60 años, fuma 20 cigarrillos al día desde los 18 años y ha empezado a notar que se le cae el párpado derecho, con miosis y enoftalmos derechos. Respecto a la sintomatología ocular, ¿dónde se localiza la lesión?",
+    "options": ["Las fibras simpáticas", "Nervio motor ocular común", "Núcleo de Edinger-Westphal", "Fibras parasimpáticas", "Músculo tarsal"],
+    "correctIndex": 0
+  },
+  {
+    "text": "Mujer de 13 años que presenta escoliosis dorsal derecha de 35 grados, con signo de Risser 1 y con la primera menstruación hace 3 meses. La actitud correcta a tomar será:",
+    "options": ["Recomendar natación", "Prescribir ortesis tipo corsé", "Derivar a fisioterapia", "Revisar en 6 meses"],
+    "correctIndex": 1
+  },
+  {
+    "text": "Un hombre de 46 años con trastorno bipolar tipo I en tratamiento con litio acude a urgencias con un cuadro de confusión, temblor grueso, disartria, ataxia y mioclonías. El ECG muestra bradicardia sinusal con ensanchamiento del QRS. La litemia es de 3,8 mEq/l (margen normal: 0,8-1,2 mEq/l). ¿Cuál de las siguientes opciones terapéutica estaría más indicada?",
+    "options": ["Aminofilina", "Carbón activado", "Hemodiálisis", "Diuresis forzada"],
+    "correctIndex": 2
+  },
+  {
+    "text": "Un paciente de 64 años, fumador, con antecedentes de diabetes mellitus tipo 2 y bronquiectasias, acude por tos con expectoración purulenta, fiebre y pérdida de 4 kg de peso en los últimos 2 meses. En la radiografía de tórax se objetiva un nódulo cavitado en lóbulo superior derecho con pared gruesa e irregular. Entre los siguientes diagnósticos de sospecha consideraría MÁS probable:",
+    "options": ["Neoplasia pulmonar", "Tuberculosis diseminada", "Nocardiosis", "Aspergilosis"],
+    "correctIndex": 3
+  },
+  {
+    "text": "Mujer de 68 años con antecedentes de 2 episodios depresivos mayores previos, ambos tratados con escitalopram con buena respuesta. En el episodio actual está siendo tratada con escitalopram 20 mg/día desde hace 6 semanas. Ahora está más activa, duerme solo 4 horas, habla más de lo habitual, está más alegre y expansiva. ¿Qué pensaría que tiene la paciente?",
+    "options": ["Trastorno bipolar tipo I", "Hipomanía inducida por fármacos", "Respuesta normal al escitalopram", "Demencia frontal"],
+    "correctIndex": 2
+  },
+  {
+    "text": "Una mujer de 24 años de edad consulta al haber apreciado adenopatías inguinales bilaterales. En la exploración se confirma la existencia de adenopatías blandas, indoloras, bilaterales en ambas cadenas inguinales, de 1-2 cm de diámetro. No se palpan otras adenopatías ni organomegalias y no tiene fiebre ni otros síntomas acompañantes. ¿Qué prueba considera imprescindible?",
+    "options": ["Serología de lúes", "Exploración ginecológica", "No hacer exploraciones complementarias", "Prueba de Paul-Bunnell"],
+    "correctIndex": 2
+  },
+  {
+    "text": "Encontrándose de guardia, se avisa a su equipo por un paciente que ha presentado un episodio súbito de disnea. A su llegada, el paciente está muy disneico, con cianosis central y periférica, taquipneico con tiraje subcostal. La saturación de oxígeno medida mediante pulsioximetría es del 75%. Se administra oxígeno al 100% mediante mascarilla con reservorio sin conseguir mejorar la saturación de oxígeno. ¿Cuál es la causa de la hipoxemia?",
+    "options": ["Cortocircuito", "Hipoventilación", "Baja presión de O2 inspirado", "Enfermedad neuromuscular"],
+    "correctIndex": 0
+  }
+]

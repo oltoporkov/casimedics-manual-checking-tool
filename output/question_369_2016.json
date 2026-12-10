@@ -1,0 +1,42 @@
+{
+  "id": 369,
+  "year": 2016,
+  "question_id_specific": 122,
+  "full_question": "Acude a la consulta un hombre de 67 años, ex­ fumador, con el diagnóstico de EPOC grave (índice multidimensional BODE 5, FEVl 38%, índice de masa corporal 23, índice de disnea según la escala mMRC 3, distancia recorrida en la prueba de los 6 minutos marcha 260 m) que ha tenido 3 ingresos hospitalarios por exacerbación de su EPOC en los últimos 7 meses. Además presenta antecedentes de HTA, cardiopatía isquémica con IAM hace 5 años y claudicación intermitente. En la exploración clínica destaca una disminución del murmullo vesicular con sibilancias espiratorias en ambos campos pulmonares y una saturación en la oximetría del 88%. ¿Cuál de las siguientes estrategias terapéuticas NO sería recomendable para este paciente?:",
+  "full_answer": "Iniciar pauta de glucocorticoides orales durante 6 meses para el control de las exacerbaciones",
+  "type": "",
+  "options": {
+    "1": "Ajuste del tratamiento inhalado con bronco­dilatadores de larga duración combinando anticolinérgicos y beta-2 adrenérgicos con glucocorticoides inhalados",
+    "2": "Iniciar pauta de glucocorticoides orales durante 6 meses para el control de las exacerbaciones",
+    "3": "Comprobar que el paciente realiza correctamente la técnica inhalatoria",
+    "4": "Iniciar pauta de oxigenoterapia crónica domiciliaria",
+    "5": null
+  },
+  "correct_option": 2,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Los corticoides sistémicos en estos pacientes deben de utilizarse principalmente en las exacerbaciones agudas, no para el control de las exacerbaciones."
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

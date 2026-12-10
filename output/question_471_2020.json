@@ -1,0 +1,42 @@
+{
+  "id": 471,
+  "year": 2020,
+  "question_id_specific": 139,
+  "full_question": "Niño de 7 años traído a urgencias tras caerse de un columpio sobre la mano derecha. No tiene antecedentes de interés. Presenta deformidad en dorso de tenedor de la muñeca e impotencia funcional, con situación neurovascular distal normal. ¿Qué lesión espera encontrar en la radiografía urgente que solicita?",
+  "full_answer": "Epifisiolisis distal del radio",
+  "type": "",
+  "options": {
+    "1": "Fractura – luxación de Monteggia",
+    "2": "Fractura de la cabeza radial",
+    "3": "Epifisiolisis distal del radio",
+    "4": "Fractura en tallo verde de cúbito",
+    "5": null
+  },
+  "correct_option": 3,
+  "explanations": {
+    "1": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Nos están contando clínica y deformidad a nivel de la muñeca no a nivel del codo por lo que descartamos 1 y 2."
+    },
+    "2": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Nos están contando clínica y deformidad a nivel de la muñeca no a nivel del codo por lo que descartamos 1 y 2."
+    },
+    "3": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Con la deformidad y dolor en radio distal esperamos una fractura a dicho nivel por lo que marcamos 3."
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

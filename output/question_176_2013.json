@@ -1,0 +1,48 @@
+{
+  "id": 176,
+  "year": 2013,
+  "question_id_specific": 57,
+  "full_question": "Mujer de 56 años de edad, con antecedentes de esquizofrenia bien controlada, sin hábitos tóxicos. Ingresada por neumonía en lóbulo medio con un pequeño derrame pleural metaneumónico asociado y en tratamiento con levofloxacino 500 mg/24h . Presenta buena evolución clínica salvo por persistencia de febrícula y leucocitosis al sexto día de tratamíento. No se dispone de estudios microbiológicos. La conducta más adecuada es:",
+  "full_answer": "Realizar toracocentesis para descartar empiema",
+  "type": "",
+  "options": {
+    "1": "La evolución es normal, debe mantenerse tratamiento hasta completar los 10 días",
+    "2": "Se considera un fracaso terapéutico y debe modificar el tratamiento antibiótico",
+    "3": "Realizar toracocentesis para descartar empiema",
+    "4": "Asociar corticoides a dosis de 0.5 mg/Kg/día al tratamiento antibiótico",
+    "5": "Realizar broncoscopia con biopsia, aspiración y lavado broncoalveolar"
+  },
+  "correct_option": 3,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "3": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "El tratamiento antibiótico en principio es correcto y antes de plantear cambios de tratamiento, debe de evaluarse la posibilidad de empiematización."
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "5": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

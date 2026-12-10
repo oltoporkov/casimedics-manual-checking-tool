@@ -1,0 +1,42 @@
+{
+  "id": 507,
+  "year": 2020,
+  "question_id_specific": 89,
+  "full_question": "Un hombre de 46 años con trastorno bipolar es llevado a urgencias tras una sobreingesta de carbonato de litio. En la exploración destaca temblor intenso, ataxia, disartria, mioclonías y fasciculaciones. La litemia es de 4,1 mEq/L (toxicidad > 1,6 mEq/L). ¿Cuál de las siguientes opciones terapéutica estaría más indicada?:",
+  "full_answer": "Hemodiálisis",
+  "type": "",
+  "options": {
+    "1": "Aminofilina asociado a un catártico",
+    "2": "Carbón activado",
+    "3": "Hemodiálisis",
+    "4": "Diuresis forzada",
+    "5": null
+  },
+  "correct_option": 3,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

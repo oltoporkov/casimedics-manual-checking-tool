@@ -1,0 +1,1014 @@
+[
+  {
+    "id": 150,
+    "year": 2012,
+    "question_id_specific": 201,
+    "full_question": "Nos consulta una mujer de 84 años, por insomnio de conciliación. Tras fracasar a medidas de higuiene del sueño, se decide iniciar tratamiento farmacológico. ¿Cuál de los siguientes fármacos selecionaría para la paciente?",
+    "full_answer": "Lormetacepam",
+    "type": "",
+    "options": {
+      "1": "Diacepam",
+      "2": "Lormetacepam",
+      "3": "Fenobarbital",
+      "4": "Clordiacepóxido",
+      "5": "Cloracepato"
+    },
+    "correct_option": 2,
+    "explanations": {
+      "1": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "la respuesta menos lesiva es la 2. ¿Por qué? Porque es el de vida media más corta y no quiere que la señora se caiga al día siguiente.",
+        "form_explanation": "la respuesta menos lesiva es la 2. ¿Por qué? Porque es el de vida media más corta y no quiere que la señora se caiga al día siguiente.",
+        "sheet_responses": []
+      },
+      "3": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      },
+      "4": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 369,
+    "year": 2016,
+    "question_id_specific": 122,
+    "full_question": "Acude a la consulta un hombre de 67 años, ex­ fumador, con el diagnóstico de EPOC grave (índice multidimensional BODE 5, FEVl 38%, índice de masa corporal 23, índice de disnea según la escala mMRC 3, distancia recorrida en la prueba de los 6 minutos marcha 260 m) que ha tenido 3 ingresos hospitalarios por exacerbación de su EPOC en los últimos 7 meses. Además presenta antecedentes de HTA, cardiopatía isquémica con IAM hace 5 años y claudicación intermitente. En la exploración clínica destaca una disminución del murmullo vesicular con sibilancias espiratorias en ambos campos pulmonares y una saturación en la oximetría del 88%. ¿Cuál de las siguientes estrategias terapéuticas NO sería recomendable para este paciente?:",
+    "full_answer": "Iniciar pauta de glucocorticoides orales durante 6 meses para el control de las exacerbaciones",
+    "type": "",
+    "options": {
+      "1": "Ajuste del tratamiento inhalado con bronco­dilatadores de larga duración combinando anticolinérgicos y beta-2 adrenérgicos con glucocorticoides inhalados",
+      "2": "Iniciar pauta de glucocorticoides orales durante 6 meses para el control de las exacerbaciones",
+      "3": "Comprobar que el paciente realiza correctamente la técnica inhalatoria",
+      "4": "Iniciar pauta de oxigenoterapia crónica domiciliaria",
+      "5": null
+    },
+    "correct_option": 2,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Este tratamiento sí sería recomendable porque el paciente tiene un diagnóstico de EPOC grave. En este contexto, el ajuste del tratamiento inhalado con broncodilatadores de larga duración, asociados a glucocorticoides inhalados, está indicado para reducir exacerbaciones y mejorar el control de la enfermedad."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Los corticoides sistémicos en estos pacientes deben de utilizarse principalmente en las exacerbaciones agudas, no para el control de las exacerbaciones.",
+        "form_explanation": "Los corticoides sistémicos en estos pacientes deben de utilizarse principalmente en las exacerbaciones agudas, no para el control de las exacerbaciones.",
+        "sheet_responses": []
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Es esencial que el paciente se administre correctamente los inhaladores para que estos no pierdan efectividad, por lo que sí es recomendable revisar cómo los utiliza."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Al tener una saturación basal de oxigeno del 88%, se recomienda iniciar esta pauta de oxigenoterapia, ya que mejora en los pacientes la supervivencia."
+          }
+        ]
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 263,
+    "year": 2014,
+    "question_id_specific": 37,
+    "full_question": "Juan tiene 60 años, fuma de 2 paquetes/día desde hace años y refiere desde hace 6 meses tos persistente. Comprueba que su párpado izquierdo está más caído y que la pupila de ese ojo es más pequeña. Juan refiere que la parte medial de su mano izquierda está adormecida y con menos fuerza. Su médico comprueba la ptosis palpebral y la miosis izquierda; comprueba que Puede cerrar con fuerza ambos párpados simétricamente y que las dos pupilas responden correctamente a la luz. Además comprueba que no suda por la hemicara izquierda, que siente menos el pinchazo en la superficie interna de dicha mano y que tiene menos fuerza en la prensión de dicha mano. Respecto a la sintomatología ocular, ¿dónde se localiza la lesión?",
+    "full_answer": "Las fibras simpáticas, en algún nivel que abarcaría desde el hipotálamo a la columna de Clark interinedio-lateral de la médula dorsal",
+    "type": "",
+    "options": {
+      "1": "Las fibras simpáticas, en algún nivel que abarcaría desde el hipotálamo a la columna de Clark interinedio-lateral de la médula dorsal",
+      "2": "El nervio motor ocular común izquierdo en el mesencéfalo",
+      "3": "El núcleo de Edinger-Westphal, encima del núcleo del nervio motor ocular común izquierdo",
+      "4": "Las fibras parasimpáticas, en algún nivel que abarcaría desde el núcleo de Edinger-Westphal hasta el músculo constrictor de la pupila izquierda",
+      "5": "El músculo tarsal exclusivamente"
+    },
+    "correct_option": 1,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Se trata de un sindrome de claude bernard horner y probablemente la correcta sea la 1.",
+        "form_explanation": "Se trata de un sindrome de claude bernard horner y probablemente la correcta sea la 1.",
+        "sheet_responses": []
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Esta afectación no puede localizarse en el nervio motor ocular común ya que se debe a una lesión de la vía simpática ocular."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "El núcleo de Edinger-Westphal, en realidad, se localiza en el mesencéfalo y es el origen de la vía parasimpática."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Se trataría de un síndrome de Horner a causa de una alteración del sistema simpático."
+          }
+        ]
+      },
+      "5": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Este músculo tarsal, cuando se lesiona, produce ptosis solamente, y no hay alteración de la pupila ni anhidrosis, por lo que la lesión no proviene de aquí."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 616,
+    "year": 2022,
+    "question_id_specific": 119,
+    "full_question": "Mujer de 13 años, sin antecedentes relevantes, con menarquia hace 3 meses, seguida desde los 10 años por escoliosis idiopática que ha empeorado. En la exploración física presenta una giba de 7 grados en el test de Adams y en el escoliograma una curva toracolumbar T4-L1 de 35 grados de Cobb y un Risser 0. La actitud correcta a tomar será:",
+    "full_answer": "Prescribir una ortesis tipo corsé",
+    "type": "",
+    "options": {
+      "1": "Recomendar natación y revisión en tres meses",
+      "2": "Prescribir una ortesis tipo corsé",
+      "3": "Derivar a fisioterapia para elastificación del raquis",
+      "4": "Revisar en 6 meses con una nueva radiografía",
+      "5": null
+    },
+    "correct_option": 2,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Si la paciente tuviese una curvatura inferior a 25 grados sería recomendable esta opción, pero en este caso su curvatura es de 35 grados por lo que el método de acción debe de ser diferente."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Ortesis. Angulo de Cobb entre 25º – 45º. Esqueleto inmaduro (Risser 0).",
+        "form_explanation": "Ortesis. Angulo de Cobb entre 25º – 45º. Esqueleto inmaduro (Risser 0).",
+        "sheet_responses": []
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Esto se recomendaría si la curva fuera mayor de 50 grados y como paso previo a una posible cirugía. En este caso, la curva de la paciente no supera ni alcanza este límite."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "No es recomendable solicitar radiografías de forma frecuente porque hay riesgo de irradiación."
+          }
+        ]
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 507,
+    "year": 2020,
+    "question_id_specific": 89,
+    "full_question": "Un hombre de 46 años con trastorno bipolar es llevado a urgencias tras una sobreingesta de carbonato de litio. En la exploración destaca temblor intenso, ataxia, disartria, mioclonías y fasciculaciones. La litemia es de 4,1 mEq/L (toxicidad > 1,6 mEq/L). ¿Cuál de las siguientes opciones terapéutica estaría más indicada?:",
+    "full_answer": "Hemodiálisis",
+    "type": "",
+    "options": {
+      "1": "Aminofilina asociado a un catártico",
+      "2": "Carbón activado",
+      "3": "Hemodiálisis",
+      "4": "Diuresis forzada",
+      "5": null
+    },
+    "correct_option": 3,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "La aminofilina no tiene ningún papel en el tratamiento por intoxicación de litio. Los catárticos no son útiles en intoxicaciones graves."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "El carbón activado no absorbe el litio ni reduce la absorción para facilitar la eliminación."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Al ser elevada la litemia, junto a los altos niveles de toxicidad, el mejor tratamiento sería una depuración extracorpórea."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Aunque el litio se elimina por la orina en su mayor parte, esta opción sería insuficiente en intoxicaciones graves y niveles muy elevados."
+          }
+        ]
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 365,
+    "year": 2016,
+    "question_id_specific": 100,
+    "full_question": "Un paciente de 64 años de edad, agricultor, ex­ fumador (5 años), EPOC y afecto de artritis reumatoide en tratamiento corticoideo. Consulta en urgencias por presentar cefalea intensa de 2 días de evolución con desviación de comisura bucal. Como antecedente, relata que tras cuadro gripal hace un mes, persiste tos, expectoración purulenta y ocasionalmente hemoptoica, febrícula, anorexia, astenia y pérdida de peso. A su llegada se aprecia la existencia de fiebre de 38.2ºC, abscesos cutáneos múltiples en manos, espalda y nalgas (algunos con trayectos fistulosos) y parálisis facial central derecha, infiltrados apicales con pequeño derrame pleural asociado en la radiografía de tórax y leucocitosis con neutrofilia. Entre los siguientes diagnósticos de sospecha consideraría MÁS probable:",
+    "full_answer": "Aspergilosis",
+    "type": "",
+    "options": {
+      "1": "Neoplasia pulmonar con metástasis cerebrales",
+      "2": "Tuberculosis diseminada",
+      "3": "Nocardiosis",
+      "4": "Aspergilosis",
+      "5": null
+    },
+    "correct_option": 4,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "El cuadro clínico del paciente muestra un cuadro infeccioso, no neoplásico."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "La Tuberculosis puede afectar a pulmón y cerebro pero no abscesos cutáneos.",
+        "form_explanation": "La Tuberculosis puede afectar a pulmón y cerebro pero no abscesos cutáneos.",
+        "sheet_responses": []
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "La nocardia tipicamente puede afectar a inmunosuprimidos, en especial con alteración de la inmunidad celular como es la producida por los esteroides, y puede cursar con afectación pulmonar, abscesos cerebrales y cutáneos.",
+        "form_explanation": "La nocardia tipicamente puede afectar a inmunosuprimidos, en especial con alteración de la inmunidad celular como es la producida por los esteroides, y puede cursar con afectación pulmonar, abscesos cerebrales y cutáneos.",
+        "sheet_responses": []
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Aspergillus tampoco afecta a piel.",
+        "form_explanation": "Aspergillus tampoco afecta a piel.",
+        "sheet_responses": []
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 392,
+    "year": 2016,
+    "question_id_specific": 223,
+    "full_question": "Mujer de 68 años, con antecedentes de 2 episodios depresivos mayores a lo largo de su vida, que consulta por síntomas de tristeza, decaimiento, anhedonia, astenia y anorexia compatibles con un nuevo episodio depresivo. Se pautan 10 mg de escitalopram y se evalúa 2 semanas después. En esta revisión la paciente refiere estar muy bien, se despierta temprano muy hiperactiva y con ‘muchas ganas de hacer cosas’, dice tener mucha energía y está más habladora de lo que en ella es habitual. No refiere estar irritable y es capaz de dormir 6 horas continuadamente. Ante esta situación, ¿qué pensaría que tiene la paciente?",
+    "full_answer": "Respuesta normal al escitalopram",
+    "type": "",
+    "options": {
+      "1": "Trastorno bipolar tipo I",
+      "2": "Hipomanía inducida por fármacos",
+      "3": "Respuesta normal al escitalopram",
+      "4": "Demencia frontal",
+      "5": null
+    },
+    "correct_option": 3,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Para poder afirmar que se trata de un trastorno bipolar tipo I necesitamos confirmar si también han persistido los síntomas después del efecto de la medicación."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "hay un dato claro que “descarta” el viraje hipo/maníaco y es la capacidad de mantener el sueño.",
+        "form_explanation": "hay un dato claro que “descarta” el viraje hipo/maníaco y es la capacidad de mantener el sueño.",
+        "sheet_responses": []
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "En realidad, esto no sería una respuesta normal al ISRS, se trataría de un efecto adverso. Lo más probable es que sean una hipomanía inducida por fármacos, ya que estos síntomas aparecen con la utilización de este medicamento."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Aunque puede haber conductas similares, la demencia frontal cursa de forma más progresiva y deteriorante con otros síntomas."
+          }
+        ]
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 301,
+    "year": 2016,
+    "question_id_specific": 232,
+    "full_question": "Una mujer de 24 años de edad consulta al haber apreciado adenopatías inguinales. En el interrogatorio no se recoge la presencia de ninguna molestia local ni datos sugerentes de infección de transmisión sexual. En la exploración se aprecian dos adenopatías, una en cada ingle, de 1 cm de diámetro mayor, blandas, móviles, no dolorosas. No se aprecia ninguna lesión cutánea en miembros inferiores, ano o periné. ¿Qué prueba considera imprescindible?",
+    "full_answer": "Por las características clínicas parece tratarse de unos ganglios normales y no deben hacerse exploraciones complementarias",
+    "type": "",
+    "options": {
+      "1": "Una serología de lúes puesto que lo más probable es que se trate de una infección por Treponema pallidum",
+      "2": "Una exploración ginecológica a fin de descartar un cáncer de ovario",
+      "3": "Por las características clínicas parece tratarse de unos ganglios normales y no deben hacerse exploraciones complementarias",
+      "4": "Debe realizarse una prueba de Paul-Bunnell a ﬁn de descartar una mononucleosis infecciosa",
+      "5": null
+    },
+    "correct_option": 3,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Al no disponer de datos que sugieran una infección de transmisión sexual, esta opción parece poco probable."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "No se sospecha cáncer de ovario ya que no hay otros síntomas relacionados que hagan pensarlo. Este cáncer se suele diagnosticar en estadios más avanzados y suele ir acompañado de dolor abdominal entre otros."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "En el adulto sano pueden presentarse ganglios inguinales palpables de hasta 2 centímetros que pueden considerarse dentro de la normalidad. No está justificado el estudio complementario de estos ganglios linfáticos normales.",
+        "form_explanation": "En el adulto sano pueden presentarse ganglios inguinales palpables de hasta 2 centímetros que pueden considerarse dentro de la normalidad. No está justificado el estudio complementario de estos ganglios linfáticos normales.",
+        "sheet_responses": []
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Las adenopatías que aparecen con la mononucleosis infecciosa suele encontrarse en la zona cervical."
+          }
+        ]
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 368,
+    "year": 2016,
+    "question_id_specific": 121,
+    "full_question": "Encontrándose de guardia médica en el Servicio de Urgencias de su hospital, tiene que atender a un paciente de 64 años de edad con insuficiencia respiratoria aguda. Su estado clínico es crítico, con baja saturación de oxígeno e inestabilidad hemodinámica. Se realiza Rx urgente de tórax que muestra atelectasia de 2/3 del pulmón derecho. Se procede a intubación orotraqueal y ventilación en modo asistido, con Fi02 de 1,0. En una gasometría arterial practicada posterior­ mente obtenemos estos valores: pH 7,23; Pa02 60 mmHg y PaC02 30 mmHg. ¿Cuál es la causa de la hipoxemia?:",
+    "full_answer": "Cortocircuito",
+    "type": "",
+    "options": {
+      "1": "Cortocircuito",
+      "2": "Hipoventilación",
+      "3": "Baja presión de 02 inspirado",
+      "4": "Enfermedad neuromuscular",
+      "5": null
+    },
+    "correct_option": 1,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "La FiO2 de 1 y la hiperventilación con la ventilación mecánica, demostrada por la baja PCO2, no consiguen remontar suficientemente la PO2, debido a un trastorno en la V/Q, con shunt probable en la zona de la atelectasia pulmonar, probablemente aguda, dado que el pulmón no ha podido crear mecanismos compensatorios de limitar la perfusión en las zonas mal ventiladas.",
+        "form_explanation": "La FiO2 de 1 y la hiperventilación con la ventilación mecánica, demostrada por la baja PCO2, no consiguen remontar suficientemente la PO2, debido a un trastorno en la V/Q, con shunt probable en la zona de la atelectasia pulmonar, probablemente aguda, dado que el pulmón no ha podido crear mecanismos compensatorios de limitar la perfusión en las zonas mal ventiladas.",
+        "sheet_responses": []
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "La hipoventilación se caracteriza por un aumento del CO₂ en sangre (PaCO₂ > 45 mmHg). En este paciente, al estar recibiendo ventilación mecánica asistida correctamente programada, no es habitual que se presente hipoventilación, ya que el respirador asegura un volumen y frecuencia respiratoria suficientes para eliminar el CO₂."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Al paciente se le está aplicando una FiO₂ del 100%, por lo que no puede deberse a una baja presión de 0₂ inspirado."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "En una enfermedad neuromuscular, la hipoventilación es de tipo aislado. El paciente está intubado y conectado a ventilación mecánica, lo que corrige la hipoventilación y normaliza la eliminación de CO₂."
+          }
+        ]
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 176,
+    "year": 2013,
+    "question_id_specific": 57,
+    "full_question": "Mujer de 56 años de edad, con antecedentes de esquizofrenia bien controlada, sin hábitos tóxicos. Ingresada por neumonía en lóbulo medio con un pequeño derrame pleural metaneumónico asociado y en tratamiento con levofloxacino 500 mg/24h . Presenta buena evolución clínica salvo por persistencia de febrícula y leucocitosis al sexto día de tratamíento. No se dispone de estudios microbiológicos. La conducta más adecuada es:",
+    "full_answer": "Realizar toracocentesis para descartar empiema",
+    "type": "",
+    "options": {
+      "1": "La evolución es normal, debe mantenerse tratamiento hasta completar los 10 días",
+      "2": "Se considera un fracaso terapéutico y debe modificar el tratamiento antibiótico",
+      "3": "Realizar toracocentesis para descartar empiema",
+      "4": "Asociar corticoides a dosis de 0.5 mg/Kg/día al tratamiento antibiótico",
+      "5": "Realizar broncoscopia con biopsia, aspiración y lavado broncoalveolar"
+    },
+    "correct_option": 3,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Al tomar antibióticos, la evolución adecuada conlleva la desaparición de la fiebre, y todavía presenta febrícula. Pero el derrame pleural sí que puede mantenerse durante varios días hasta su completa desaparición."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Modificar el antibiótico no es siempre el tratamiento más adecuado. Es posible que este sea correcto, pero es necesario colocar un tubo de drenaje a la paciente para ayudar a resolver la enfermedad."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "El tratamiento antibiótico en principio es correcto y antes de plantear cambios de tratamiento, debe de evaluarse la posibilidad de empiematización.",
+        "form_explanation": "El tratamiento antibiótico en principio es correcto y antes de plantear cambios de tratamiento, debe de evaluarse la posibilidad de empiematización.",
+        "sheet_responses": []
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Los corticoides no están recomendados para un empiema como en este caso, ya que no son eficaces."
+          }
+        ]
+      },
+      "5": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Una broncoscopia solo es útil si hay sospechas de neoplasias o infecciones, algo que se descarta en la observación, y no sería eficaz en este caso, ya que tampoco permite diagnosticar el empiema."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 473,
+    "year": 2020,
+    "question_id_specific": 141,
+    "full_question": "El diagnóstico más probable de un paciente de 74 años que desde hace dos meses comienza con dolor lumbar irradiado a miembros inferiores, claudicación neurógena y limitación a la extensión el tronco es:",
+    "full_answer": "Estenosis de canal lumbar",
+    "type": "",
+    "options": {
+      "1": "Hernia discal de L4-L5",
+      "2": "Fractura vertebral lumbar",
+      "3": "Inestabilidad vertebral L5-S1",
+      "4": "Estenosis de canal lumbar",
+      "5": null
+    },
+    "correct_option": 4,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "La hernia discal de este tipo suele afectar a pacientes más jóvenes. No es habitual que origine claudicación neurógena progresiva en un paciente de edad avanzada. Además, el dato de limitación a la extensión del tronco orienta más hacia un proceso degenerativo del canal lumbar que hacia una hernia discal aislada."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "En este caso, no hay evidencia ni se menciona que el paciente haya sufrido un traumatismo, por lo que no hace pensar que los síntomas se deban a una fractura vertebral lumbar."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "La inestabilidad vertebral L5-S1 no produce claudicación neurógena, sino dolor lumbar que se irradia hacia la parte inferior del cuerpo."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Nos están mostrando un cuadro de estenosis de canal lumbar (Respuesta 4 correcta). El paciente muestra el cuadro clínico característico: Dolor lumbar que se alivia al flexionar el tronco hacia delante, dolor radicular con afectación de miembros inferiores y claudicación neurógena.",
+        "form_explanation": "Nos están mostrando un cuadro de estenosis de canal lumbar (Respuesta 4 correcta). El paciente muestra el cuadro clínico característico: Dolor lumbar que se alivia al flexionar el tronco hacia delante, dolor radicular con afectación de miembros inferiores y claudicación neurógena.",
+        "sheet_responses": []
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 471,
+    "year": 2020,
+    "question_id_specific": 139,
+    "full_question": "Niño de 7 años traído a urgencias tras caerse de un columpio sobre la mano derecha. No tiene antecedentes de interés. Presenta deformidad en dorso de tenedor de la muñeca e impotencia funcional, con situación neurovascular distal normal. ¿Qué lesión espera encontrar en la radiografía urgente que solicita?",
+    "full_answer": "Epifisiolisis distal del radio",
+    "type": "",
+    "options": {
+      "1": "Fractura – luxación de Monteggia",
+      "2": "Fractura de la cabeza radial",
+      "3": "Epifisiolisis distal del radio",
+      "4": "Fractura en tallo verde de cúbito",
+      "5": null
+    },
+    "correct_option": 3,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Nos están contando clínica y deformidad a nivel de la muñeca no a nivel del codo por lo que descartamos 1 y 2.",
+        "form_explanation": "Nos están contando clínica y deformidad a nivel de la muñeca no a nivel del codo por lo que descartamos 1 y 2.",
+        "sheet_responses": []
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Nos están contando clínica y deformidad a nivel de la muñeca no a nivel del codo por lo que descartamos 1 y 2.",
+        "form_explanation": "Nos están contando clínica y deformidad a nivel de la muñeca no a nivel del codo por lo que descartamos 1 y 2.",
+        "sheet_responses": []
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "Con la deformidad y dolor en radio distal esperamos una fractura a dicho nivel por lo que marcamos 3.",
+        "form_explanation": "Con la deformidad y dolor en radio distal esperamos una fractura a dicho nivel por lo que marcamos 3.",
+        "sheet_responses": []
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Este tipo de fracturas se producen en el cúbito y radio y no producen ningún tipo de deformidad en la muñeca."
+          }
+        ]
+      },
+      "5": {
+        "exist": false,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": []
+      }
+    }
+  },
+  {
+    "id": 265,
+    "year": 2014,
+    "question_id_specific": 137,
+    "full_question": "Hombre de 65 años con antecedente de neoplasia de páncreas en curso de quimioterapia. Consulta en Urgencias por dolor y edema de todo el miembro inferior desde ingle. ¿Qué prueba diagnóstica es más coste-efectiva para confirmar la sospecha diagnóstica?",
+    "full_answer": "Ecografía doppler venosa",
+    "type": "",
+    "options": {
+      "1": "Dímero D",
+      "2": "Resonancia magnética",
+      "3": "Flebografía",
+      "4": "Ecografía doppler venosa",
+      "5": "TAC helicoidal"
+    },
+    "correct_option": 4,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "La prueba del Dímero D no sería lo bastante específica para reconocer el diagnóstico en este caso."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "La utilización de la resonancia magnética tiene un coste elevado tanto de adquisición del aparataje como de mantenimiento, dado que las técnicas de imagen que confiere son complejas."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "La flebografía, aunque es la mejor prueba de referencia para el diagnóstico de TVP, es más invasiva y se trata de un procedimiento de coste elevado."
+          }
+        ]
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "La ecografia dopler es la prueba mas precisa y que permite posteriormente controlar la evolucion de la enfermedad de forma no invasiva.",
+        "form_explanation": "La ecografia dopler es la prueba mas precisa y que permite posteriormente controlar la evolucion de la enfermedad de forma no invasiva.",
+        "sheet_responses": []
+      },
+      "5": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Al igual que la resonancia magnética, utilizar un TAC helicoidal elevaría los costes al ser una prueba con técnicas de imagen complejas."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 264,
+    "year": 2014,
+    "question_id_specific": 135,
+    "full_question": "Una mujer de 24 años es encontrada tirada en la calle por unos transeúntes. Al llegar el quipo de emergencias la encontraron con una saturación de oxígeno del 88% respirando aire ambiente y al examen pupilas puntiformes. Se la traslada a la urgencia del hospital más cercano, donde la gasometría arterial basal muestra: pH 7,25, PaC02 60 mmHg, Pa02 58 mmHg, bicarbonato de 26 mEq/1 y exceso de bases de -1. En sangre el sodio es 137 mEq/1 y el cloruro 100 mEq/1. Desde cl punto de vista gasométrico la paciente tiene:",
+    "full_answer": "Acidosis respiratoria pura",
+    "type": "",
+    "options": {
+      "1": "Insuficiencia respiratoria parcial",
+      "2": "Acidosis metabólica",
+      "3": "Acidosis respiratoria pura",
+      "4": "Alcalosis respiratoria por falta de cloro",
+      "5": "La gasometría solo puede ser de sangre venosa"
+    },
+    "correct_option": 3,
+    "explanations": {
+      "1": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "El valor de oxígeno es inferior a 60 y el carbónico superior a 50, por lo que la insuficiencia respiratoria es global."
+          }
+        ]
+      },
+      "2": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Como el bicarbonato tiene un valor dentro de la normalidad, podemos descartar una acidosis metabólica."
+          }
+        ]
+      },
+      "3": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "La acidosis con PCO2 elevada, hipoxemia y bicarbonato normal, sugiere una acidosis respiratoria aguda de instauracion rápida probablemente por intoxicacion por drogas o farmacos.",
+        "form_explanation": "La acidosis con PCO2 elevada, hipoxemia y bicarbonato normal, sugiere una acidosis respiratoria aguda de instauracion rápida probablemente por intoxicacion por drogas o farmacos.",
+        "sheet_responses": []
+      },
+      "4": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "El pH es inferior a 7,33 y la PaCO₂ está elevada, compatible con acidosis respiratoria pura por hipoventilación. El bicarbonato normal descarta origen metabólico."
+          }
+        ]
+      },
+      "5": {
+        "exist": true,
+        "char_ranges": [],
+        "word_ranges": [],
+        "text": "",
+        "form_explanation": "",
+        "sheet_responses": [
+          {
+            "user": 1,
+            "text": "Una muestra venosa suele tener una presión de oxígeno baja. Al encontrarse una PaO₂ claramente por encima de ese rango, lo más coherente es que la muestra proceda de sangre arterial, no venosa."
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "id": 265,
+  "year": 2014,
+  "question_id_specific": 137,
+  "full_question": "Hombre de 65 años con antecedente de neoplasia de páncreas en curso de quimioterapia. Consulta en Urgencias por dolor y edema de todo el miembro inferior desde ingle. ¿Qué prueba diagnóstica es más coste-efectiva para confirmar la sospecha diagnóstica?",
+  "full_answer": "Ecografía doppler venosa",
+  "type": "",
+  "options": {
+    "1": "Dímero D",
+    "2": "Resonancia magnética",
+    "3": "Flebografía",
+    "4": "Ecografía doppler venosa",
+    "5": "TAC helicoidal"
+  },
+  "correct_option": 4,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "La ecografia dopler es la prueba mas precisa y que permite posteriormente controlar la evolucion de la enfermedad de forma no invasiva."
+    },
+    "5": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

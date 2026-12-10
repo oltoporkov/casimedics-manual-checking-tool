@@ -1,0 +1,48 @@
+{
+  "id": 150,
+  "year": 2012,
+  "question_id_specific": 201,
+  "full_question": "Nos consulta una mujer de 84 años, por insomnio de conciliación. Tras fracasar a medidas de higuiene del sueño, se decide iniciar tratamiento farmacológico. ¿Cuál de los siguientes fármacos selecionaría para la paciente?",
+  "full_answer": "Lormetacepam",
+  "type": "",
+  "options": {
+    "1": "Diacepam",
+    "2": "Lormetacepam",
+    "3": "Fenobarbital",
+    "4": "Clordiacepóxido",
+    "5": "Cloracepato"
+  },
+  "correct_option": 2,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "la respuesta menos lesiva es la 2. ¿Por qué? Porque es el de vida media más corta y no quiere que la señora se caiga al día siguiente."
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "5": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

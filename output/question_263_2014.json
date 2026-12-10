@@ -1,0 +1,48 @@
+{
+  "id": 263,
+  "year": 2014,
+  "question_id_specific": 37,
+  "full_question": "Juan tiene 60 años, fuma de 2 paquetes/día desde hace años y refiere desde hace 6 meses tos persistente. Comprueba que su párpado izquierdo está más caído y que la pupila de ese ojo es más pequeña. Juan refiere que la parte medial de su mano izquierda está adormecida y con menos fuerza. Su médico comprueba la ptosis palpebral y la miosis izquierda; comprueba que Puede cerrar con fuerza ambos párpados simétricamente y que las dos pupilas responden correctamente a la luz. Además comprueba que no suda por la hemicara izquierda, que siente menos el pinchazo en la superficie interna de dicha mano y que tiene menos fuerza en la prensión de dicha mano. Respecto a la sintomatología ocular, ¿dónde se localiza la lesión?",
+  "full_answer": "Las fibras simpáticas, en algún nivel que abarcaría desde el hipotálamo a la columna de Clark interinedio-lateral de la médula dorsal",
+  "type": "",
+  "options": {
+    "1": "Las fibras simpáticas, en algún nivel que abarcaría desde el hipotálamo a la columna de Clark interinedio-lateral de la médula dorsal",
+    "2": "El nervio motor ocular común izquierdo en el mesencéfalo",
+    "3": "El núcleo de Edinger-Westphal, encima del núcleo del nervio motor ocular común izquierdo",
+    "4": "Las fibras parasimpáticas, en algún nivel que abarcaría desde el núcleo de Edinger-Westphal hasta el músculo constrictor de la pupila izquierda",
+    "5": "El músculo tarsal exclusivamente"
+  },
+  "correct_option": 1,
+  "explanations": {
+    "1": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Se trata de un sindrome de claude bernard horner y probablemente la correcta sea la 1."
+    },
+    "2": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "5": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

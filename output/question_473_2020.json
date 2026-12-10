@@ -1,0 +1,42 @@
+{
+  "id": 473,
+  "year": 2020,
+  "question_id_specific": 141,
+  "full_question": "El diagnóstico más probable de un paciente de 74 años que desde hace dos meses comienza con dolor lumbar irradiado a miembros inferiores, claudicación neurógena y limitación a la extensión el tronco es:",
+  "full_answer": "Estenosis de canal lumbar",
+  "type": "",
+  "options": {
+    "1": "Hernia discal de L4-L5",
+    "2": "Fractura vertebral lumbar",
+    "3": "Inestabilidad vertebral L5-S1",
+    "4": "Estenosis de canal lumbar",
+    "5": null
+  },
+  "correct_option": 4,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Nos están mostrando un cuadro de estenosis de canal lumbar (Respuesta 4 correcta). El paciente muestra el cuadro clínico característico: Dolor lumbar que se alivia al flexionar el tronco hacia delante, dolor radicular con afectación de miembros inferiores y claudicación neurógena."
+    }
+  }
+}

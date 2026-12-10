@@ -1,0 +1,42 @@
+{
+  "id": 365,
+  "year": 2016,
+  "question_id_specific": 100,
+  "full_question": "Un paciente de 64 años de edad, agricultor, ex­ fumador (5 años), EPOC y afecto de artritis reumatoide en tratamiento corticoideo. Consulta en urgencias por presentar cefalea intensa de 2 días de evolución con desviación de comisura bucal. Como antecedente, relata que tras cuadro gripal hace un mes, persiste tos, expectoración purulenta y ocasionalmente hemoptoica, febrícula, anorexia, astenia y pérdida de peso. A su llegada se aprecia la existencia de fiebre de 38.2ºC, abscesos cutáneos múltiples en manos, espalda y nalgas (algunos con trayectos fistulosos) y parálisis facial central derecha, infiltrados apicales con pequeño derrame pleural asociado en la radiografía de tórax y leucocitosis con neutrofilia. Entre los siguientes diagnósticos de sospecha consideraría MÁS probable:",
+  "full_answer": "Aspergilosis",
+  "type": "",
+  "options": {
+    "1": "Neoplasia pulmonar con metástasis cerebrales",
+    "2": "Tuberculosis diseminada",
+    "3": "Nocardiosis",
+    "4": "Aspergilosis",
+    "5": null
+  },
+  "correct_option": 4,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "La Tuberculosis puede afectar a pulmón y cerebro pero no abscesos cutáneos."
+    },
+    "3": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "La nocardia tipicamente puede afectar a inmunosuprimidos, en especial con alteración de la inmunidad celular como es la producida por los esteroides, y puede cursar con afectación pulmonar, abscesos cerebrales y cutáneos."
+    },
+    "4": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Aspergillus tampoco afecta a piel."
+    }
+  }
+}

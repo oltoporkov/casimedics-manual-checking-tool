@@ -1,0 +1,42 @@
+{
+  "id": 616,
+  "year": 2022,
+  "question_id_specific": 119,
+  "full_question": "Mujer de 13 años, sin antecedentes relevantes, con menarquia hace 3 meses, seguida desde los 10 años por escoliosis idiopática que ha empeorado. En la exploración física presenta una giba de 7 grados en el test de Adams y en el escoliograma una curva toracolumbar T4-L1 de 35 grados de Cobb y un Risser 0. La actitud correcta a tomar será:",
+  "full_answer": "Prescribir una ortesis tipo corsé",
+  "type": "",
+  "options": {
+    "1": "Recomendar natación y revisión en tres meses",
+    "2": "Prescribir una ortesis tipo corsé",
+    "3": "Derivar a fisioterapia para elastificación del raquis",
+    "4": "Revisar en 6 meses con una nueva radiografía",
+    "5": null
+  },
+  "correct_option": 2,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "Ortesis. Angulo de Cobb entre 25º – 45º. Esqueleto inmaduro (Risser 0)."
+    },
+    "3": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}

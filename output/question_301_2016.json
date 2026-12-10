@@ -1,0 +1,42 @@
+{
+  "id": 301,
+  "year": 2016,
+  "question_id_specific": 232,
+  "full_question": "Una mujer de 24 años de edad consulta al haber apreciado adenopatías inguinales. En el interrogatorio no se recoge la presencia de ninguna molestia local ni datos sugerentes de infección de transmisión sexual. En la exploración se aprecian dos adenopatías, una en cada ingle, de 1 cm de diámetro mayor, blandas, móviles, no dolorosas. No se aprecia ninguna lesión cutánea en miembros inferiores, ano o periné. ¿Qué prueba considera imprescindible?",
+  "full_answer": "Por las características clínicas parece tratarse de unos ganglios normales y no deben hacerse exploraciones complementarias",
+  "type": "",
+  "options": {
+    "1": "Una serología de lúes puesto que lo más probable es que se trate de una infección por Treponema pallidum",
+    "2": "Una exploración ginecológica a fin de descartar un cáncer de ovario",
+    "3": "Por las características clínicas parece tratarse de unos ganglios normales y no deben hacerse exploraciones complementarias",
+    "4": "Debe realizarse una prueba de Paul-Bunnell a ﬁn de descartar una mononucleosis infecciosa",
+    "5": null
+  },
+  "correct_option": 3,
+  "explanations": {
+    "1": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "2": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    },
+    "3": {
+      "exist": true,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": "En el adulto sano pueden presentarse ganglios inguinales palpables de hasta 2 centímetros que pueden considerarse dentro de la normalidad. No está justificado el estudio complementario de estos ganglios linfáticos normales."
+    },
+    "4": {
+      "exist": false,
+      "char_ranges": [],
+      "word_ranges": [],
+      "text": ""
+    }
+  }
+}
