@@ -12,27 +12,38 @@ function ProgressBar() {
 
   const total = state.questions.length;
   const verified = state.questions.filter(q => q.verified).length;
-  const percentage = Math.round((verified / total) * 100);
+  // "Needs revision" also counts as checked: the reviewer has looked at the question
+  const needsRevision = state.questions.filter(q => q.flagged && !q.verified).length;
+  const done = verified + needsRevision;
+  const percentage = Math.round((done / total) * 100);
+  const verifiedWidth = (verified / total) * 100;
+  const revisionWidth = (needsRevision / total) * 100;
 
   return (
     <div className="bg-white rounded-lg shadow-sm border border-slate-200 p-4 mb-4">
       <div className="flex items-center justify-between mb-2">
         <span className="text-sm font-medium text-slate-600">Progress</span>
-        <span className="text-sm font-semibold text-slate-700">{verified} / {total}</span>
+        <span className="text-sm font-semibold text-slate-700">{done} / {total}</span>
       </div>
-      <div className="h-2 bg-slate-100 rounded overflow-hidden">
+      <div className="h-2 bg-slate-100 rounded overflow-hidden flex">
         <div
-          className="h-full bg-emerald-500 rounded transition-all duration-500 ease-out"
-          style={{ width: `${percentage}%` }}
+          className="h-full bg-emerald-500 transition-all duration-500 ease-out"
+          style={{ width: `${verifiedWidth}%` }}
+        />
+        <div
+          className="h-full bg-amber-400 transition-all duration-500 ease-out"
+          style={{ width: `${revisionWidth}%` }}
         />
       </div>
       <div className="flex justify-between mt-1.5">
         <span className="text-xs text-slate-500">
-          {percentage}% complete
+          {percentage}% checked
+          <span className="text-emerald-600"> · {verified} verified</span>
+          <span className="text-amber-600"> · {needsRevision} need revision</span>
         </span>
-        {verified === total && total > 0 && (
+        {done === total && total > 0 && (
           <span className="text-xs text-emerald-600 font-medium">
-            All verified
+            All checked
           </span>
         )}
       </div>
