@@ -61,6 +61,10 @@ export function questionToJSON(question: Question): QuestionJSON {
     correct_option: question.correct_option,
     correct_option_old: question.correct_option_old,
     verified: question.verified,
+    needs_revision: question.flagged,
+    revision_reason: question.flagged && question.revision_reason.trim()
+      ? question.revision_reason.trim()
+      : undefined,
     explanations,
   };
 }

@@ -89,7 +89,7 @@ function EditableExplanation({ label, tone, value, oldValue, onChange }: {
 }
 
 export function QuestionEditor() {
-  const { state, updateQuestion, verifyQuestion } = useFormContext();
+  const { state, updateQuestion, verifyQuestion, flagQuestion } = useFormContext();
 
   if (state.selectedQuestionIndex === null || !state.questions[state.selectedQuestionIndex]) {
     return (
@@ -168,6 +168,17 @@ export function QuestionEditor() {
             <p className="text-sm text-slate-500">Year: {question.year} | ID: {question.question_id_specific}</p>
           </div>
 
+          <div className="flex items-center gap-2">
+          <button
+            onClick={() => flagQuestion(index)}
+            className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
+              question.flagged
+                ? 'bg-amber-500 text-white'
+                : 'bg-slate-200 text-slate-600 hover:bg-slate-300'
+            }`}
+          >
+            {question.flagged ? '⚠ Needs Revision' : 'Mark as Needs Revision'}
+          </button>
           <button
             onClick={() => verifyQuestion(index)}
             className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
@@ -178,8 +189,25 @@ export function QuestionEditor() {
           >
             {question.verified ? '✓ Verified' : 'Mark as Verified'}
           </button>
+          </div>
         </div>
       </div>
+
+      {/* Revision reason (only when the question is marked as needing revision) */}
+      {question.flagged && (
+        <div className="px-5 py-4 bg-amber-50 border-b border-amber-200">
+          <label className="block text-xs font-medium text-amber-700 uppercase tracking-wide mb-1.5">
+            Reason for revision (optional)
+          </label>
+          <textarea
+            value={question.revision_reason}
+            onChange={(e) => updateQuestion(index, { revision_reason: e.target.value })}
+            rows={3}
+            placeholder="e.g. Correct option looks wrong; explanation for option 3 is incomplete..."
+            className="w-full px-3 py-2 text-sm border border-amber-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-amber-400"
+          />
+        </div>
+      )}
 
       {/* Question Text */}
       <div className="px-5 py-4 bg-blue-50 border-b border-slate-200">

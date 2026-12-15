@@ -13,6 +13,7 @@ export function ExportPanel() {
   }
 
   const verifiedCount = state.questions.filter(q => q.verified).length;
+  const revisionCount = state.questions.filter(q => q.flagged).length;
   const totalCount = state.questions.length;
 
   // Generate export filename based on imported filename
@@ -67,7 +68,7 @@ export function ExportPanel() {
       </h2>
 
       {/* Stats */}
-      <div className="grid grid-cols-2 gap-2 mb-4">
+      <div className="grid grid-cols-3 gap-2 mb-4">
         <div className="bg-slate-50 rounded-md p-2.5 text-center">
           <p className="text-xl font-bold text-slate-700">{totalCount}</p>
           <p className="text-xs text-slate-500">Total</p>
@@ -75,6 +76,10 @@ export function ExportPanel() {
         <div className="bg-emerald-50 rounded-md p-2.5 text-center">
           <p className="text-xl font-bold text-emerald-600">{verifiedCount}</p>
           <p className="text-xs text-emerald-600">Verified</p>
+        </div>
+        <div className="bg-amber-50 rounded-md p-2.5 text-center">
+          <p className="text-xl font-bold text-amber-600">{revisionCount}</p>
+          <p className="text-xs text-amber-600">Revision</p>
         </div>
       </div>
 

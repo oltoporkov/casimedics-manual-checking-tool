@@ -43,7 +43,8 @@ export function DataImport() {
           };
         }),
         verified: q.verified === true,
-        flagged: false,
+        flagged: q.needs_revision === true,
+        revision_reason: typeof q.revision_reason === 'string' ? q.revision_reason : '',
         modified: false,
       }));
 

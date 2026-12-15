@@ -81,6 +81,7 @@ export function mergeData(
       options,
       verified: false,
       flagged: false,
+      revision_reason: '',
       modified: false,
     });
 

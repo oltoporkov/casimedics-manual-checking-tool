@@ -41,7 +41,8 @@ export interface Question {
 
   // UI state
   verified: boolean;
-  flagged: boolean;
+  flagged: boolean; // "needs revision"
+  revision_reason: string;
   modified: boolean;
 }
 
@@ -63,6 +64,8 @@ export interface QuestionJSON {
   correct_option: number;
   correct_option_old?: number;
   verified: boolean;
+  needs_revision: boolean;
+  revision_reason?: string;
   explanations: {
     [key: string]: {
       exist: boolean;

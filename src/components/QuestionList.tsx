@@ -41,7 +41,15 @@ export function QuestionList() {
                   </span>
                 </div>
 
-                {question.verified ? (
+                {question.flagged ? (
+                  <span
+                    title={question.revision_reason || 'Needs revision'}
+                    className={`w-4 h-4 rounded flex items-center justify-center text-xs ${
+                      isSelected ? 'bg-amber-400 text-white' : 'bg-amber-100 text-amber-600'
+                    }`}>
+                    !
+                  </span>
+                ) : question.verified ? (
                   <span className={`w-4 h-4 rounded flex items-center justify-center text-xs ${
                     isSelected ? 'bg-emerald-400 text-white' : 'bg-emerald-100 text-emerald-600'
                   }`}>

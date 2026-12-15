@@ -67,6 +67,8 @@ function appReducer(state: AppState, action: AppAction): AppState {
         newQuestions[index] = {
           ...newQuestions[index],
           verified: !newQuestions[index].verified,
+          // Verifying a question clears its revision mark
+          flagged: newQuestions[index].verified ? newQuestions[index].flagged : false,
         };
       }
 
@@ -84,6 +86,8 @@ function appReducer(state: AppState, action: AppAction): AppState {
         newQuestions[index] = {
           ...newQuestions[index],
           flagged: !newQuestions[index].flagged,
+          // A question that needs revision can't also be verified
+          verified: newQuestions[index].flagged ? newQuestions[index].verified : false,
         };
       }
 
